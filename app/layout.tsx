@@ -18,6 +18,9 @@ export const metadata: Metadata = {
     description: "Explore Pata Pushpo’s digital space—a vibrant showcase of creativity and connections. Discover beautiful plants, connect with our community, and experience the essence of nature and innovation all in one place.",
     type: "profile",
   },
+  verification: {
+    google: "Dgbhejn6gvhMQJ4IFK97ztRXlDG8eG0MEXxrA_TCK4s"
+  },
 }
 
 export default function RootLayout({
