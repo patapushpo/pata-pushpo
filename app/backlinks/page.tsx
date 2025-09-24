@@ -1,7 +1,27 @@
 import React from "react";
 import Head from "next/head";
+import { Metadata } from "next";
 
-const page: React.FC = () => {
+
+export const metadata: Metadata = {
+  title: "Health Checkup Packages: Why Regular Screening Matters for a Healthy Life",
+  description:
+    "Discover the importance of health checkup packages. Learn how regular medical screenings help prevent diseases, save costs, and promote a healthier lifestyle.",
+  keywords: ["Pata Pushpo", "backlinks", "references", "SEO"],
+  openGraph: {
+    title: "Health Checkup Packages: Why Regular Screening Matters for a Healthy Life",
+    description:
+      "Discover the importance of health checkup packages. Learn how regular medical screenings help prevent diseases, save costs, and promote a healthier lifestyle.",
+    type: "website",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+}
+
+const page: React.FC = () => {    
+
   return (
     <>
       <Head>
